@@ -11,24 +11,19 @@
  |    |         └── 📄 navIMage1.jpg
  |    └── 📂 footer
  |         ├── 📄 footer.html
- |         |── 📄 footer.css
- |         └── 📂 image
- |              └── 📄 footerIMage1.jpg
- ├── 📂 home
- |    ├── 📄 home.html
- |    |── 📄 home.css
- |    └── 📂 image
- |         └── 📄 navIMage1.jpg
+ |         └── 📄 footer.css
+ ├── 📂 main
+ |    ├── 📄 main.html
+ |    |── 📄 main.css
+ |    └── 📄 main.js
  ├── 📂 search
  |    ├── 📄 search.html
  |    |── 📄 search.css
-.         📄 search.js
- |    └── 📂 search_image
- |         └── 📄 eventIMage1.jpg
+ |    └── 📄 search.js  
  └── 📂 detail
            |── 📄 detail.html
            |── 📄 detail.css
-           |── 📂 image
+           └── 📄 detail.js
                 └── 📄 manIMage1.jpg
 
 ``` 
