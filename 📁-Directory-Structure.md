@@ -24,6 +24,6 @@
            |── 📄 detail.html
            |── 📄 detail.css
            └── 📄 detail.js
-                └── 📄 manIMage1.jpg
+              
 
 ``` 
