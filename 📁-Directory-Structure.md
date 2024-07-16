@@ -18,10 +18,11 @@
  |    |── 📄 home.css
  |    └── 📂 image
  |         └── 📄 navIMage1.jpg
- ├── 📂 event
- |    ├── 📄 event.html
- |    |── 📄 event.css
- |    └── 📂 image
+ ├── 📂 search
+ |    ├── 📄 search.html
+ |    |── 📄 search.css
+.         📄 search.js
+ |    └── 📂 search_image
  |         └── 📄 eventIMage1.jpg
  └── 📂 category
       └── 📂 man
