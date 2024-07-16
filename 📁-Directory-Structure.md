@@ -3,7 +3,7 @@
 📂 main (root)
  ├── 📂 common
  |    |    ├── 📄 common.css
- |    |    ├── 📄 apikey.js
+ |    |    └── 📄 apikey.js
  |    ├── 📂 nav
  |    |    ├── 📄 nav.html
  |    |    ├── 📄 nav.css
@@ -21,9 +21,9 @@
  |    |── 📄 search.css
  |    └── 📄 search.js  
  └── 📂 detail
-           |── 📄 detail.html
-           |── 📄 detail.css
-           └── 📄 detail.js
+      |── 📄 detail.html
+      |── 📄 detail.css
+      └── 📄 detail.js
               
 
 ``` 
