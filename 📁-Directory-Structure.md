@@ -2,7 +2,8 @@
 
 📂 main (root)
  ├── 📂 common
- |    |    
+ |    |    ├── 📄 common.css
+ |    |    ├── 📄 apikey.js
  |    ├── 📂 nav
  |    |    ├── 📄 nav.html
  |    |    ├── 📄 nav.css
@@ -24,16 +25,10 @@
 .         📄 search.js
  |    └── 📂 search_image
  |         └── 📄 eventIMage1.jpg
- └── 📂 category
-      └── 📂 man
-           |── 📄 man.html
-           |── 📄 man.css
+ └── 📂 detail
+           |── 📄 detail.html
+           |── 📄 detail.css
            |── 📂 image
-           |    └── 📄 manIMage1.jpg
-           └── 📂 mandetail
-                |── mandetail.html  
-                |── manDetail.css
-                └── 📂 image
-                     └── 📄 manDetailIMage1.jpg
+                └── 📄 manIMage1.jpg
 
 ``` 
