@@ -7,15 +7,16 @@
  |    ├── 📂 nav
  |    |    ├── 📄 nav.html
  |    |    ├── 📄 nav.css
- |    |    └── 📂 image
- |    |         └── 📄 navIMage1.jpg
+
  |    └── 📂 footer
  |         ├── 📄 footer.html
  |         └── 📄 footer.css
- ├── 📂 main
- |    ├── 📄 main.html
- |    |── 📄 main.css
- |    └── 📄 main.js
+ ├── 📂 home
+ |    ├── 📄 home.html
+ |    |── 📄 home.css
+ |    └── 📄 home.js
+ |    |    └── 📂 image
+ |    |         └── 📄 TBD.jpg
  ├── 📂 search
  |    ├── 📄 search.html
  |    |── 📄 search.css
